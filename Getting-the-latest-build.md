@@ -1,5 +1,9 @@
-Testers, You can find the latest stable build by clicking the green tick (or red cross) on the repository home page,
+Testers, You can find the latest stable build by clicking the green tick on the repository home page,
 then clicking 'details'
+
+> N.B If it shows a red cross, then the latest build has failed. You can look in the 'Actions' tab for the latest green tick.
+
+> N.B If it shows an orange dot, then the latest build is still in progress. It should only take a couple of minutes.
 
 ![Screen Shot 2021-12-06 at 8 29 54 pm](https://user-images.githubusercontent.com/50697488/144918239-f842a66b-2ae4-4ffc-85bf-262748e1e29e.png)
 
