@@ -39,4 +39,4 @@ A simple help text has *only just* been added. Whilst it's content is bare bones
 
 
 # Reporting
-[Fill out this form](https://forms.gle/ZXovLtFSh4Ps4Gx36) for any issues, crashes, and
+[Fill out this form](https://forms.gle/ZXovLtFSh4Ps4Gx36) for any issues, crashes, confusion or suggestions.
