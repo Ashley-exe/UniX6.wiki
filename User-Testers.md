@@ -1,4 +1,7 @@
-Testers, You can find the latest stable build by clicking the green tick on the repository home page,
+
+# Getting the latest build
+
+You can find the latest stable build by clicking the green tick on the repository home page,
 then clicking 'details'
 
 > N.B If it shows a red cross, then the latest build has failed. You can look in the 'Actions' tab for the latest green tick.
@@ -19,4 +22,19 @@ On the summary tab, you can see the jar artefact created by the build.
 
 ![Screen Shot 2021-12-06 at 8 30 38 pm](https://user-images.githubusercontent.com/50697488/144918233-2bfede16-4193-4d9d-9182-9cd78a625edc.png)
 
+# Execution
+I suggest running the game via the console, so that the output can be saved and included in crash reports.
 
+## Checking that java is installed
+`java --version` will run and give you a version string. X6 requires Java 1.13 or higher.
+
+## Running
+`java -jar /path/to/desktop-1.0.jar` will begin execution of the game.
+
+
+# Getting help
+A simple help text has *only just* been added. Whilst it's content is bare bones, this is where you can learn how to interact and play with the game, especially in future builds.
+
+
+# Reporting
+[Fill out this form](https://forms.gle/ZXovLtFSh4Ps4Gx36) for any issues, crashes, and
