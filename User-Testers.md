@@ -25,6 +25,8 @@ On the summary tab, you can see the jar artefact created by the build.
 # Execution
 I suggest running the game via the console, so that the output can be saved and included in crash reports.
 
+Most terminals allow you to `ctrl+s` to save it to disk.
+
 ## Checking that java is installed
 `java --version` will run and give you a version string. X6 requires Java 1.13 or higher.
 
