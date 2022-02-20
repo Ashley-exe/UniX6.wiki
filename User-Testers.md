@@ -18,16 +18,18 @@ On the summary tab, you can see the jar artifact created by the build.
 ![Screen Shot 2021-12-06 at 8 30 38 pm](https://user-images.githubusercontent.com/50697488/144918233-2bfede16-4193-4d9d-9182-9cd78a625edc.png)
 
 # Execution
-I suggest running the game via the console, so that the output can be saved and included in crash reports.
+You should be able to run by double clicking, but I suggest running the game via the console so that the output can be saved and included in crash reports.
 
-Most terminals allow you to `ctrl+s` to save it to disk.
+Most terminals allow you to `ctrl+s` to save it to disk. ***Windows does not. See below.***
 
 ## Checking that java is installed
 `java --version` will run and give you a version string. X6 requires Java 1.8 or higher.
 
 ## Running
-`java -jar /path/to/desktop-1.0.jar` will begin execution of the game.
+***On windows***, to save the output of this command use :
+`java -jar /path/to/desktop-1.0.jar > c:\PATH\TO\FOLDER\OUTPUT.txt | type c:\PATH\TO\FOLDER\OUTPUT.txt`
 
+Otherwise just `java -jar /path/to/desktop-1.0.jar`
 
 # Getting help
 A simple help text has *only just* been added. Whilst it's content is bare bones, this is where you can learn how to interact and play with the game, especially in future builds.
