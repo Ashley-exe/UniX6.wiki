@@ -13,7 +13,7 @@ then clicking 'details'
 ![Screen Shot 2021-12-06 at 8 30 00 pm](https://user-images.githubusercontent.com/50697488/144918237-8f409889-cff1-405e-b2a4-64c2834ea13d.png)
 
 After clicking the tick, you'll be taken to see the cloud build.
-On the summary tab, you can see the jar artefact created by the build.
+On the summary tab, you can see the jar artifact created by the build.
 
 ![Screen Shot 2021-12-06 at 8 30 38 pm](https://user-images.githubusercontent.com/50697488/144918233-2bfede16-4193-4d9d-9182-9cd78a625edc.png)
 
