@@ -31,6 +31,8 @@ Most terminals allow you to `ctrl+s` to save it to disk. ***Windows does not. Se
 
 Otherwise just `java -jar /path/to/desktop-1.0.jar`
 
+If you want to save the console output on linux, you'll just have to figure it out the same way you do for everything else about your computer...
+
 # Getting help
 A simple help text has *only just* been added. Whilst it's content is bare bones, this is where you can learn how to interact and play with the game, especially in future builds.
 
