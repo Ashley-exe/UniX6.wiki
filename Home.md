@@ -18,10 +18,33 @@ Welcome to the UniX6 wiki!
 
 * World generation system
 * State machine system
+
+* Tech tree
+ - Production
+ - Dependancies
+ - Cost
+
 * Units
+ - Movement
+ - Attack
+ - defence and retaliation
+ - View range
+ - data
+ - production
+ - classes
+ - sprites
+ - sub sprites
+ - Dependencies
+ - obsolete by
+
 * Settlements
+ - improvements
+ - production
+ - stats
+ - names
+
 * Spotify
-* Movement
+* 
 * warroom
 * Menu
 * Load screen
